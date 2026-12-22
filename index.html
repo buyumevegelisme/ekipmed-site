@@ -1,261 +1,20 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-  <script>
-(function() {
-  var userAgent = navigator.userAgent || navigator.vendor || window.opera;
-
-  function goStore() {
-    if (/android/i.test(userAgent)) {
-      window.location.replace("https://play.google.com/store/apps/details?id=com.buyumevegelisme.yavrum");
-    } else if (/iPhone|iPad|iPod/.test(userAgent) && !window.MSStream) {
-      window.location.replace("https://apps.apple.com/tr/app/ekipmed/id6746462280?l=tr");
-    }
-  }
-
-  // 0.5 saniye sonra çalış
-  setTimeout(goStore, 500);
-})();
-</script>
   <meta charset="UTF-8" />
-  <title>EkipMed</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <title>EkipMed | Nöbet Takibi, İlaç Hesaplama ve Ekip Uyumu</title>
+  <meta name="description" content="EkipMed sağlık çalışanlarına özel ücretsiz dijital asistandır. Nöbet listeni fotoğraftan aktar, ekibinle nöbet karşılaştır, ilaç doz ve infüzyon hesapla, maaş ve özlük takibini tek uygulamadan yönet." />
+  <link rel="canonical" href="https://ekipmed.net/" />
+  <link rel="icon" type="image/png" href="https://i.hizliresim.com/7hkw84p.png" />
+  <link rel="apple-touch-icon" href="https://i.hizliresim.com/7hkw84p.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
 
-  <link rel="icon" type="image/png" href="https://i.hizliresim.com/7hkw84p.png">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
-
-  <style>
-    #navbar-iframe, .navbar, .header-outer, .nav-bar {
-      display: none !important;
-      visibility: hidden !important;
-      height: 0 !important;
-    }
-
-    html, body {
-      margin: 0 !important;
-      padding: 0 !important;
-      width: 100%;
-      min-height: 100%;
-      overflow-x: hidden;
-      background: linear-gradient(135deg, #f4f7f6 0%, #e9f0f8 50%, #fff3e0 100%);
-      font-family: 'Inter', sans-serif;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      position: relative;
-    }
-
-    .bg-container {
-      position: fixed;
-      inset: 0;
-      z-index: 0;
-      display: flex;
-      align-items: center;
-      opacity: 0.4; 
-      pointer-events: none;
-    }
-
-    .bg-row {
-      display: flex;
-      overflow: hidden;
-      width: 100%;
-      user-select: none;
-    }
-
-    .marquee-inner {
-      display: flex;
-      width: max-content;
-      animation: scroll 40s linear infinite;
-    }
-
-    .bg-images img {
-      width: 280px; 
-      height: auto;
-      margin: 0 20px;
-      border-radius: 24px;
-      box-shadow: 0 15px 40px rgba(0,0,0,0.1);
-      flex-shrink: 0;
-    }
-
-    @keyframes scroll {
-      0% { transform: translateX(0); }
-      100% { transform: translateX(-50%); }
-    }
-
-    .top-title {
-      margin-top: 20px;
-      font-size: 14px;
-      font-weight: 700;
-      color: #0d47a1; 
-      cursor: pointer;
-      z-index: 20;
-      text-align: center;
-      padding: 10px 20px;
-      background: rgba(13, 71, 161, 0.1);
-      border: 1px solid rgba(13, 71, 161, 0.2);
-      border-radius: 15px;
-      transition: all 0.2s ease;
-    }
-
-    .top-title:hover {
-      background: rgba(13, 71, 161, 0.15);
-    }
-
-    .container {
-      width: 92%;
-      max-width: 400px;
-      z-index: 10;
-      position: relative;
-      margin-top: 20px;
-    }
-
-    .card {
-      background: rgba(255, 255, 255, 0.95);
-      border-radius: 35px;
-      padding: 30px 20px;
-      box-shadow: 0 25px 50px rgba(13, 71, 161, 0.1);
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      text-align: center;
-      backdrop-filter: blur(10px);
-      border: 1px solid rgba(255, 255, 255, 0.8);
-    }
-
-    .logo {
-      width: 85px;
-      height: 85px;
-      margin-bottom: 15px;
-      border-radius: 22px;
-      box-shadow: 0 8px 25px rgba(13, 71, 161, 0.15);
-    }
-
-    .app-name {
-      font-size: 32px;
-      font-weight: 700;
-      margin-bottom: 2px;
-      color: #0d47a1; 
-    }
-
-    .tagline {
-      font-size: 14px;
-      font-weight: 400;
-      color: #555;
-      margin-bottom: 8px;
-      line-height: 1.4;
-    }
-
-    .highlight {
-      color: #e65100; 
-      font-weight: 700;
-    }
-
-    .subtitle {
-      font-size: 13px;
-      font-weight: 600;
-      color: #666;
-      margin-bottom: 20px;
-      background: #f0f4f8;
-      padding: 6px 14px;
-      border-radius: 20px;
-    }
-
-    .button-group {
-      display: flex;
-      width: 100%;
-      gap: 10px;
-      margin-bottom: 18px;
-    }
-
-    .store-btn {
-      flex: 1;
-      text-decoration: none;
-      padding: 14px 2px;
-      border-radius: 15px;
-      font-weight: 700;
-      font-size: 12px;
-      transition: all 0.2s ease;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      background-color: #0d47a1; 
-      color: #ffffff;
-      border: none;
-      box-shadow: 0 4px 15px rgba(13, 71, 161, 0.2);
-    }
-
-    .store-btn:hover {
-      background-color: #1565c0;
-      transform: translateY(-2px);
-      box-shadow: 0 6px 20px rgba(13, 71, 161, 0.3);
-    }
-
-    .store-btn.orange-btn {
-      background-color: #e65100;
-      box-shadow: 0 4px 15px rgba(230, 81, 0, 0.2);
-    }
-    .store-btn.orange-btn:hover {
-      background-color: #f57c00;
-      box-shadow: 0 6px 20px rgba(230, 81, 0, 0.3);
-    }
-
-    .main-image {
-      width: 100%;
-      border-radius: 20px;
-      height: 180px;
-      object-fit: cover;
-      box-shadow: 0 4px 15px rgba(0,0,0,0.05);
-      transition: transform 0.2s;
-    }
-    .main-image:hover {
-      transform: scale(1.02);
-    }
-
-    .footer {
-      width: 100%;
-      margin-top: 20px;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
-
-    .contact-link {
-      text-decoration: none;
-      background: #f8f9fa;
-      border: 1px solid #e0e0e0;
-      padding: 12px;
-      border-radius: 12px;
-      color: #0d47a1;
-      font-weight: 600;
-      font-size: 13px;
-      transition: background 0.2s;
-    }
-    .contact-link:hover {
-      background: #f0f4f8;
-    }
-
-    .privacy-link {
-      color: #999;
-      font-size: 11px;
-      text-decoration: none;
-      margin-top: 5px;
-      display: block;
-    }
-
-    .disclaimer {
-      margin: 20px 0 10px 0;
-      font-size: 10px;
-      color: #666;
-      text-align: center;
-      padding: 0 15px;
-      max-width: 400px;
-      z-index: 10;
-    }
-
-    details summary::-webkit-details-marker { display:none; }
-    details summary { list-style: none; outline: none; }
-  </style>
-
+  <!-- Google Analytics -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-Y24DC6RP3C"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -263,110 +22,395 @@
     gtag('js', new Date());
     gtag('config', 'G-Y24DC6RP3C');
   </script>
-  
-  <script>
-  function redirectToStore() {
-    var userAgent = navigator.userAgent || navigator.vendor || window.opera;
-
-    if (/android/i.test(userAgent)) {
-      window.location.href = "https://play.google.com/store/apps/details?id=com.buyumevegelisme.yavrum";
-    } else if (/iPad|iPhone|iPod/.test(userAgent) && !window.MSStream) {
-      window.location.href = "https://apps.apple.com/tr/app/ekipmed/id6746462280?l=tr";
-    } else {
-      window.location.href = "https://ekipmed.net";
-    }
-  }
-  </script>
 </head>
-
 <body>
+  <div class="cosmic-bg"></div>
+  <div class="glow-orb"></div>
+  <canvas id="star-canvas"></canvas>
 
-<div class="top-title" onclick="openDialog()">
-EkipMed sağlık profesyonelleri için neler yapabilir? ✨
-</div>
+  <header class="site-nav">
+    <div class="nav-inner">
+      <a href="/" class="brand-link">
+        <img src="https://i.hizliresim.com/7hkw84p.png" alt="EkipMed Logo" class="brand-logo" />
+        <span>EkipMed</span>
+        <span class="brand-badge">Ücretsiz</span>
+      </a>
+      <nav class="nav-links" aria-label="Ana Menü">
+        <a href="#ekranlar" class="active">Ekranlar</a>
+        <a href="#tanitim">Tanıtım</a>
+        <a href="#ozellikler">Özellikler</a>
+        <a href="#sss">Kimler İçin?</a>
+        <a href="https://www.instagram.com/ekipmedapp" target="_blank" rel="noopener noreferrer">İletişim</a>
+        <a href="privacy/">Gizlilik</a>
+      </nav>
+    </div>
+  </header>
 
-<div class="bg-container bg-images">
-  <div class="bg-row">
-    <div class="marquee-inner">
-      <img src="https://i.hizliresim.com/34pqxpp.png">
-      <img src="https://i.hizliresim.com/24c1sks.png">
-      <img src="https://i.hizliresim.com/qx0l6v0.png">
-      <img src="https://i.hizliresim.com/evf11b9.png">
-      <img src="https://i.hizliresim.com/ot7ae2o.png">
-      <img src="https://i.hizliresim.com/1jh62v1.png">
-      <img src="https://i.hizliresim.com/34pqxpp.png">
-      <img src="https://i.hizliresim.com/24c1sks.png">
-      <img src="https://i.hizliresim.com/qx0l6v0.png">
-      <img src="https://i.hizliresim.com/evf11b9.png">
-      <img src="https://i.hizliresim.com/ot7ae2o.png">
-      <img src="https://i.hizliresim.com/1jh62v1.png">
+  <main>
+    <div class="page-wrap">
+      <!-- Üst Göz Alıcı Uygulama İndirme Barı (Mobilde En Üstte) -->
+      <div class="top-download-wrap">
+        <div class="store-strip-compact">
+          <div class="store-strip-text">
+            EkipMed Mobil Uygulamasını Ücretsiz İndir
+            <span>Nöbet Takvimi • İlaç Hesaplama • Ekip Uyumu • Maaş Asistanı</span>
+          </div>
+          <div class="store-btns-compact">
+            <a href="https://play.google.com/store/apps/details?id=com.buyumevegelisme.yavrum" target="_blank" rel="noopener noreferrer" class="store-btn-sm">▶ Android İndir</a>
+            <a href="https://apps.apple.com/tr/app/ekipmed/id6746462280?l=tr" target="_blank" rel="noopener noreferrer" class="store-btn-sm ios"> iOS İndir</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hero & Doğrudan Görünür Ekran Görüntüleri -->
+      <section class="hero-grid" aria-label="EkipMed Tanıtım">
+        <div class="hero-content">
+          <div class="hero-pill">🩺 Sağlık Profesyonelleri İçin Geliştirildi • %100 Ücretsiz</div>
+          <h1 class="hero-title">
+            <span class="gradient-text">Nöbet Takibi, Mesai Planlama ve Arkadaşlarla Karşılaştırma</span> Tek Uygulamada!
+          </h1>
+          <p class="hero-subtitle">
+            EkipMed; hemşire, ebe, doktor, paramedik, ATT, sağlık teknikeri ve tüm sağlık çalışanları için geliştirilen yeni nesil dijital nöbet takip ve mesai asistanıdır. Karmaşık nöbet çizelgelerini, kâğıt listeleri ve "Bu hafta sonu kiminle nöbetçiyim?" sorularını geride bırakın.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="https://play.google.com/store/apps/details?id=com.buyumevegelisme.yavrum" target="_blank" rel="noopener noreferrer" class="store-btn-lg">
+              <div class="store-btn-icon">▶</div>
+              <div class="store-btn-meta">
+                <small>Google Play'den</small>
+                <strong>Android için İndir</strong>
+              </div>
+            </a>
+            <a href="https://apps.apple.com/tr/app/ekipmed/id6746462280?l=tr" target="_blank" rel="noopener noreferrer" class="store-btn-lg ios">
+              <div class="store-btn-icon"></div>
+              <div class="store-btn-meta">
+                <small>App Store'dan</small>
+                <strong>iOS için İndir</strong>
+              </div>
+            </a>
+          </div>
+
+          <div class="hero-trust-row">
+            <span class="trust-chip">📸 Listeden Otomatik Aktar</span>
+            <span class="trust-chip">👥 Ekip Karşılaştırma</span>
+            <span class="trust-chip">🧮 Doz &amp; İnfüzyon</span>
+          </div>
+
+          <button type="button" id="open-feature-modal" class="feature-trigger-btn">
+            EkipMed sağlık profesyonelleri için neler yapabilir? ✨
+          </button>
+        </div>
+
+        <!-- Yeni Ekran Görüntüleri Vitrini -->
+        <div class="showcase-card" id="ekranlar">
+          <div class="showcase-tabs" role="tablist" aria-label="Ekran Görüntüsü Sekmeleri">
+            <button type="button" class="tab-pill active">Nöbet Takvimi</button>
+            <button type="button" class="tab-pill">Ekip Karşılaştır</button>
+            <button type="button" class="tab-pill">Anlık Mesai</button>
+            <button type="button" class="tab-pill">Widget'lar</button>
+            <button type="button" class="tab-pill">Otomatik Aktar</button>
+            <button type="button" class="tab-pill">Tüm Araçlar</button>
+            <button type="button" class="tab-pill">Stajyer &amp; Sınav</button>
+          </div>
+
+          <div class="carousel-stage">
+            <button type="button" class="carousel-arrow prev" id="carousel-prev" aria-label="Önceki ekran">‹</button>
+            <div class="carousel-track" id="carousel-track">
+              <div class="carousel-slide">
+                <img src="1.png" alt="EkipMed Nöbet Listesi ve Renkli Aylık Takvim" loading="eager" />
+                <div class="slide-caption">
+                  <h3>Nöbet Listen Artık Cebinde</h3>
+                  <p>Renkli aylık ve haftalık takvimde tüm nöbet, gündüz ve boş günlerin tek ekranda.</p>
+                </div>
+              </div>
+              <div class="carousel-slide">
+                <img src="2.png" alt="EkipMed Arkadaşlarla Nöbet Karşılaştırma" loading="lazy" />
+                <div class="slide-caption">
+                  <h3>Arkadaşlarınla Nöbetini Karşılaştır</h3>
+                  <p>Tek kodla arkadaş ekle; ortak mesai ve birlikte boş olduğunuz günleri saniyeler içinde gör.</p>
+                </div>
+              </div>
+              <div class="carousel-slide">
+                <img src="3.png" alt="EkipMed Bugün Kim Mesaide ve Kalan İzin Takibi" loading="lazy" />
+                <div class="slide-caption">
+                  <h3>Bugün Kim Mesaide Anında Gör</h3>
+                  <p>Kendi mesaini, kalan iznini, nöbet kontrollerini ve ekibinin durumunu tek bakışta takip et.</p>
+                </div>
+              </div>
+              <div class="carousel-slide">
+                <img src="4.png" alt="EkipMed Ana Ekran Widget Desteği" loading="lazy" />
+                <div class="slide-caption">
+                  <h3>Ana Ekrandan Çalışma Planını Gör</h3>
+                  <p>Koyu ve açık tema uyumlu orta ve büyük boy widget'larla nöbetlerini kontrol et.</p>
+                </div>
+              </div>
+              <div class="carousel-slide">
+                <img src="5.png" alt="EkipMed Fotoğraftan Nöbet Listesi Aktarma" loading="lazy" />
+                <div class="slide-caption">
+                  <h3>Fotoğrafını Çek, Otomatik Aktar</h3>
+                  <p>Excel veya kağıt nöbet listeni kamerayla tara, saniyeler içinde dijital takvimine eklensin.</p>
+                </div>
+              </div>
+              <div class="carousel-slide">
+                <img src="6.png" alt="EkipMed İlaç Hesaplama, Maaş, Becayiş ve Devir Notları" loading="lazy" />
+                <div class="slide-caption">
+                  <h3>İşini Kolaylaştıran Tüm Araçlar Tek Yerde</h3>
+                  <p>İlaç hesaplama, ilaç rehberi, maaş hesabı, ücretsiz becayiş, forum, görevler ve devir notları.</p>
+                </div>
+              </div>
+              <div class="carousel-slide">
+                <img src="7.png" alt="EkipMed Stajyer ve İntern Modu ile Sınav Sayaçları" loading="lazy" />
+                <div class="slide-caption">
+                  <h3>Öğrenciden Uzmana Her Sağlıkçı İçin</h3>
+                  <p>Stajyer &amp; İntern modu, hasta/vaka takibi, rotasyon ve KPSS, TUS, DUS geri sayımları.</p>
+                </div>
+              </div>
+            </div>
+            <button type="button" class="carousel-arrow next" id="carousel-next" aria-label="Sonraki ekran">›</button>
+          </div>
+
+          <div class="carousel-dots" aria-label="Slayt göstergeleri">
+            <button type="button" class="carousel-dot active" aria-label="1. ekran"></button>
+            <button type="button" class="carousel-dot" aria-label="2. ekran"></button>
+            <button type="button" class="carousel-dot" aria-label="3. ekran"></button>
+            <button type="button" class="carousel-dot" aria-label="4. ekran"></button>
+            <button type="button" class="carousel-dot" aria-label="5. ekran"></button>
+            <button type="button" class="carousel-dot" aria-label="6. ekran"></button>
+            <button type="button" class="carousel-dot" aria-label="7. ekran"></button>
+          </div>
+
+          <div class="thumb-strip" aria-label="Küçük önizlemeler">
+            <button type="button" class="thumb-btn active"><img src="1.png" alt="Önizleme 1" /></button>
+            <button type="button" class="thumb-btn"><img src="2.png" alt="Önizleme 2" /></button>
+            <button type="button" class="thumb-btn"><img src="3.png" alt="Önizleme 3" /></button>
+            <button type="button" class="thumb-btn"><img src="4.png" alt="Önizleme 4" /></button>
+            <button type="button" class="thumb-btn"><img src="5.png" alt="Önizleme 5" /></button>
+            <button type="button" class="thumb-btn"><img src="6.png" alt="Önizleme 6" /></button>
+            <button type="button" class="thumb-btn"><img src="7.png" alt="Önizleme 7" /></button>
+          </div>
+        </div>
+      </section>
+
+      <!-- YouTube Tanıtım Videosu Bölümü -->
+      <section class="video-section" id="tanitim" aria-label="EkipMed Tanıtım Videosu">
+        <div class="video-showcase-card">
+          <div class="video-frame-wrap">
+            <iframe
+              src="https://www.youtube.com/embed/wzhZ3e1Kv_U"
+              title="EkipMed Tanıtım Videosu"
+              loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowfullscreen>
+            </iframe>
+          </div>
+          <div class="video-copy">
+            <div class="section-label">Uygulamayı Keşfet</div>
+            <h2>Kamerayla Tara, Ekibinle Karşılaştır, Hemen Başla</h2>
+            <p>
+              Aylık nöbet listesinin fotoğrafını çek; yapay zekâ destekli tarama ile tüm nöbetlerin saniyeler içinde dijital takvimine otomatik işlensin. Arkadaşlarını ekleyerek ortak boş günlerini tek ekranda yan yana gör.
+            </p>
+            <ul class="video-highlights">
+              <li>📸 <strong>Yapay Zekâ Tarama:</strong> Kâğıt ve Excel listeleri saniyede aktar.</li>
+              <li>🤝 <strong>Ortak Boş Günler:</strong> Kahve ve tatil planlarını anında yap.</li>
+              <li>📅 <strong>8 / 16 / 24 Saat Vardiya:</strong> Gündüz, icap ve izinleri renk kodla.</li>
+              <li>📲 <strong>Ana Ekran Widget'ları:</strong> Sıradaki mesaini tek bakışta gör.</li>
+            </ul>
+            <a href="https://www.youtube.com/shorts/wzhZ3e1Kv_U" target="_blank" rel="noopener noreferrer" class="yt-watch-link">
+              ▶ YouTube Shorts'ta İzle
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Özellikler Bento Grid -->
+      <section class="features-section" id="ozellikler" aria-label="EkipMed Özellikleri">
+        <div class="section-header">
+          <div class="section-label">Tamamen Ücretsiz Mobil Özellikler</div>
+          <h2 class="section-title">Sağlık Çalışanlarının Tüm İhtiyaçları Tek Ekranda</h2>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card">
+            <div class="feature-strip" style="background: linear-gradient(90deg, #60A5FA, #4F46E5);"></div>
+            <div class="feature-body">
+              <div class="feature-icon" style="background: rgba(96, 165, 250, 0.16);">📅</div>
+              <span class="feature-badge" style="background: rgba(96, 165, 250, 0.18); color: #93C5FD;">AKILLI TAKVİM</span>
+              <h3>Dijital Nöbet ve Mesai</h3>
+              <p>8, 16 veya 24 saatlik vardiya, gündüz mesaisi, icap ve izin günlerini renk kodlarıyla takip et; cihaz takvimine senkronize et.</p>
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-strip" style="background: linear-gradient(90deg, #38BDF8, #0284C7);"></div>
+            <div class="feature-body">
+              <div class="feature-icon" style="background: rgba(56, 189, 248, 0.16);">📸</div>
+              <span class="feature-badge" style="background: rgba(56, 189, 248, 0.18); color: #7DD3FC;">YAPAY ZEKÂ TARAMA</span>
+              <h3>Kamerayla Liste Aktar</h3>
+              <p>Aylık nöbet listesinin fotoğrafını çek; yapay zekâ destekli tarama ile tüm nöbetlerin dijital takvimine otomatik işlensin.</p>
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-strip" style="background: linear-gradient(90deg, #34D399, #059669);"></div>
+            <div class="feature-body">
+              <div class="feature-icon" style="background: rgba(52, 211, 153, 0.16);">👥</div>
+              <span class="feature-badge" style="background: rgba(52, 211, 153, 0.18); color: #6EE7B7;">EKİP KARŞILAŞTIRMA</span>
+              <h3>Kiminle Nöbetçisin?</h3>
+              <p>Arkadaşlarını ekle; nöbet takvimlerinizi yan yana karşılaştır, ortak boş günleri ve birimindeki çalışma düzenini anında gör.</p>
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-strip" style="background: linear-gradient(90deg, #A78BFA, #7C3AED);"></div>
+            <div class="feature-body">
+              <div class="feature-icon" style="background: rgba(167, 139, 250, 0.16);">🏥</div>
+              <span class="feature-badge" style="background: rgba(167, 139, 250, 0.18); color: #DDD6FE;">SERVİS YÖNETİMİ</span>
+              <h3>Servis &amp; Ekip Yönetimi</h3>
+              <p>Kendi servisini oluştur; devir notları, servis kuralları, malzeme takibi, servis bütçesi ve tekrarlı görevleri ekibinle yönet.</p>
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-strip" style="background: linear-gradient(90deg, #FB7185, #E11D48);"></div>
+            <div class="feature-body">
+              <div class="feature-icon" style="background: rgba(251, 113, 133, 0.16);">🧮</div>
+              <span class="feature-badge" style="background: rgba(251, 113, 133, 0.18); color: #FECDD3;">KLİNİK ASİSTAN</span>
+              <h3>İlaç Hesaplama &amp; Rehber</h3>
+              <p>Doz, infüzyon ve cc/saat hesaplamalarına ve güncel ilaç notlarına nöbet sırasında hızla ulaş; görev hatırlatıcılarını kaçırma.</p>
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-strip" style="background: linear-gradient(90deg, #FBBF24, #D97706);"></div>
+            <div class="feature-body">
+              <div class="feature-icon" style="background: rgba(251, 191, 36, 0.16);">🦺</div>
+              <span class="feature-badge" style="background: rgba(251, 191, 36, 0.18); color: #FDE68A;">MAAŞ &amp; ÖZLÜK</span>
+              <h3>Maaş, Ek Ödeme &amp; İzin</h3>
+              <p>Fazla mesai, gece ve bayram nöbeti, derece/kademe ve ek ödemeleri hesapla; yıllık izin, şua izni ve raporlarını düzenli tut.</p>
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-strip" style="background: linear-gradient(90deg, #F97316, #EA580C);"></div>
+            <div class="feature-body">
+              <div class="feature-icon" style="background: rgba(249, 115, 22, 0.16);">🎓</div>
+              <span class="feature-badge" style="background: rgba(249, 115, 22, 0.18); color: #FED7AA;">STAJYER &amp; İNTERN</span>
+              <h3>Stajyer ve İntern Modu</h3>
+              <p>Klinik, hasta, vaka, konsültasyon, bakım planı ve rotasyon takibi; dönem ekibi, KPSS/TUS/DUS sayaçları ve Focus Modu.</p>
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-strip" style="background: linear-gradient(90deg, #818CF8, #4F46E5);"></div>
+            <div class="feature-body">
+              <div class="feature-icon" style="background: rgba(129, 140, 248, 0.16);">🔄</div>
+              <span class="feature-badge" style="background: rgba(129, 140, 248, 0.18); color: #C7D2FE;">TOPLULUK</span>
+              <h3>Ücretsiz Becayiş &amp; Forum</h3>
+              <p>Türkiye genelindeki sağlık çalışanlarıyla iletişim kur, ücretsiz becayiş ilanlarına göz at ve deneyimlerini paylaş.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Kimler İçin Tasarlandı & S.S.S. -->
+      <section class="editorial-section" id="sss" aria-label="Kimler İçin Tasarlandı ve Sıkça Sorulan Sorular">
+        <div class="editorial-card">
+          <h2>Kimler İçin Tasarlandı?</h2>
+          <p>
+            Hastane, 112 Acil Sağlık Hizmetleri, ASM, şehir hastaneleri, üniversite ve özel hastanelerde görev yapan; <strong>yoğun bakım ve acil servis hemşireleri, ebeler, paramedikler, acil tıp teknikerleri (ATT), doktorlar, asistan ve intern doktorlar, sağlık memurları, sağlık teknikerleri ve tüm sağlık bölümü öğrencileri</strong> için ideal dijital takip çözümüdür.
+          </p>
+          <div class="faq-grid">
+            <div class="faq-item">
+              <h3>Stajyer ve İntern Modu neleri kapsıyor?</h3>
+              <p>Hemşirelik, ebelik, tıp fakültesi ve SHMYO öğrencileri için hasta/vaka ve konsültasyon takibi, bakım planları, rotasyon, ders notları, dönem ekibi, KPSS/TUS/DUS sayaçları ve Focus Modu sunar.</p>
+            </div>
+            <div class="faq-item">
+              <h3>Nöbet listemi tek tek girmem gerekir mi?</h3>
+              <p>Hayır. Aylık nöbet listesinin fotoğrafını çekerek yapay zekâ destekli tarama ile tüm nöbetlerini saniyeler içinde dijital takvimine aktarabilirsin.</p>
+            </div>
+            <div class="faq-item">
+              <h3>Verilerim ve gizliliğim güvende mi?</h3>
+              <p>EkipMed hasta gizliliğine ve kişisel verilerin korunmasına azami özen gösterir. Tüm detayları <a href="privacy/" style="color:#A5B4FC;">Gizlilik Politikası</a> sayfamızdan inceleyebilirsiniz.</p>
+            </div>
+            <div class="faq-item">
+              <h3>Klinik kararlarda nasıl kullanılmalıdır?</h3>
+              <p>Uygulamadaki ilaç ve doz hesaplayıcılar yardımcı asistanlık amaçlıdır. Klinik kararlarda daima resmi protokolleri ve 8 Doğru İlaç İlkesini esas alınız.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Alt Dönüşüm (İndirme) Kartı -->
+      <section class="bottom-cta-card" aria-label="Uygulamayı İndir">
+        <h2>Nöbetlerini ve Ekibini Bugün Organize Et</h2>
+        <p>Saniyeler içinde indir, ücretsiz hesabını oluştur ve tüm sağlık asistanı araçlarını hemen kullanmaya başla.</p>
+        <div class="hero-cta-group">
+          <a href="https://play.google.com/store/apps/details?id=com.buyumevegelisme.yavrum" target="_blank" rel="noopener noreferrer" class="store-btn-lg">
+            <div class="store-btn-icon">▶</div>
+            <div class="store-btn-meta">
+              <small>Google Play'den</small>
+              <strong>Android için İndir</strong>
+            </div>
+          </a>
+          <a href="https://apps.apple.com/tr/app/ekipmed/id6746462280?l=tr" target="_blank" rel="noopener noreferrer" class="store-btn-lg ios">
+            <div class="store-btn-icon"></div>
+            <div class="store-btn-meta">
+              <small>App Store'dan</small>
+              <strong>iOS için İndir</strong>
+            </div>
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-links">
+      <a href="#ekranlar">Ekran Görüntüleri</a>
+      <a href="#tanitim">Tanıtım Videosu</a>
+      <a href="#ozellikler">Özellikler</a>
+      <a href="https://www.instagram.com/ekipmedapp" target="_blank" rel="noopener noreferrer">📧 Destek ve İletişim</a>
+      <a href="privacy/">Gizlilik Politikası</a>
+    </div>
+    <p class="footer-disclaimer">
+      Bu sitede ve uygulamada yer alan araçlar sağlık çalışanlarına asistanlık etmek amacıyla geliştirilmiştir. Klinik kararlarda resmi protokolleri esas alınız.
+    </p>
+    <p class="footer-copy">© 2026 EkipMed (ekipmed.net) — Tüm hakları saklıdır.</p>
+  </footer>
+
+  <!-- Özellikler Detay Modalı -->
+  <div class="modal-backdrop" id="feature-modal">
+    <div class="modal-box">
+      <h3>EkipMed Özellikleri</h3>
+      <ul class="modal-list">
+        <li>👥 <strong>Birim Oluşturma:</strong> Servisini/birimini kur, iş arkadaşlarınla mükemmel uyumu yakala.</li>
+        <li>📅 <strong>Mesai ve Nöbet Takibi:</strong> Aylık çalışma takvimini hatasız planla, listele ve fotoğraftan otomatik aktar.</li>
+        <li>📊 <strong>Ana Ekran Planı:</strong> Günlük çalışma ve dinlenme döngünü widget'larla tek bakışta gör.</li>
+        <li>🧮 <strong>Gelişmiş İlaç Hesaplama:</strong> Doz, cc/saat ve infüzyon hesaplamalarını saniyeler içinde hatasız yap.</li>
+        <li>🪪 <strong>Özlük Bilgileri:</strong> Derece, kademe ve mesleki belgelerini güvenle arşivle.</li>
+        <li>🦺 <strong>Maaş Asistanı:</strong> Nöbet ücretleri, taban/teşvik ödemeleri ve maaş detaylarını takip et.</li>
+        <li>🎓 <strong>Stajyer &amp; İntern Modu:</strong> Hasta/vaka takibi, rotasyon ve KPSS, TUS, DUS sayaçları.</li>
+      </ul>
+      <button type="button" class="btn-primary" id="close-feature-modal">Kapat</button>
     </div>
   </div>
-</div>
 
-<div class="container">
-  <div class="card">
-    
-    <img src="https://i.hizliresim.com/7hkw84p.png" alt="EkipMed Logo" class="logo" />
-    <div class="app-container">
-        <h1 class="app-name">EkipMed</h1>
-        
-        <p class="tagline">
-            Sağlık profesyonelleri için geliştirildi. <br>
-            <span class="highlight">Üstelik tamamen ücretsiz! 🩺</span>
-        </p>
-        <nav class="subtitle">
-            Mesai &middot; Nöbet &middot; İlaç Hesaplama &middot; Ekip Uyumu
-        </nav>
-    </div>
-
-    <div class="button-group">
-      <a href="#" onclick="redirectToStore()" class="store-btn">Android için indir</a>
-      <a href="#" onclick="redirectToStore()" class="store-btn orange-btn">iOS için indir</a>
-    </div>
-
-    <a href="#" onclick="redirectToStore()">
-      <img class="main-image" src="https://cmsphoto.ww-cdn.com/superstatic/41269/art/grande/5297951-7905525.jpg?v=1558361891.4011235" alt="EkipMed Banner" />
-    </a>
-
-    <div class="footer">
-      <a href="https://www.instagram.com/ekipmedapp" target="_blank" class="contact-link">📧 Destek ve İletişim</a>
+  <!-- Ekran Görüntüsü Büyütme (Lightbox) Modalı -->
+  <div class="modal-backdrop" id="lightbox-modal">
+    <div class="lightbox-box">
+      <img id="lightbox-img" src="" alt="EkipMed Ekran Görüntüsü" />
+      <div>
+        <button type="button" class="lightbox-close" id="lightbox-close">Kapat</button>
+      </div>
     </div>
   </div>
 
-</div>
-
-<div class="disclaimer">
-Bu sitede ve uygulamada yer alan araçlar sağlık çalışanlarına asistanlık etmek amacıyla geliştirilmiştir. Klinik kararlarda resmi protokolleri esas alınız.
-<a href="https://ekipmed.net/privacy/" target="_blank" class="privacy-link">Gizlilik Politikası</a>
-</div>
-
-<div id="featureModal" style="display:none; position:fixed; inset:0; background:rgba(0,0,0,0.5); z-index:100; align-items:center; justify-content:center; backdrop-filter: blur(3px);">
-  <div style="background:#fff; padding:25px; border-radius:24px; width:85%; max-width:350px; text-align:center; box-shadow: 0 20px 40px rgba(0,0,0,0.1);">
-    <h3 style="color: #0d47a1; margin-top:0;">EkipMed Özellikleri</h3>
-<p style="font-size:13px; color: #444; text-align:left; line-height: 1.6;">
-EkipMed, sağlık çalışanlarının tüm iş yükünü tek bir uygulamada organize etmek üzere tasarlandı.<br><br>
-<strong>Mobil uygulamamızda tamamen ücretsiz:</strong><br><br>
-• 👥 <strong>Birim Oluşturma:</strong> Servisini/birimini kur, iş arkadaşlarınla mükemmel uyumu yakala.<br>
-• 📅 <strong>Mesai ve Nöbet Takibi:</strong> Aylık çalışma takvimini hatasız planla, listele.<br>
-• 📊 <strong>Ana Ekran Planı:</strong> Günlük çalışma ve dinlenme döngünü tek bakışta gör.<br>
-• 🧮 <strong>Gelişmiş İlaç Hesaplama:</strong> Doz, cc/saat ve infüzyon hesaplamalarını saniyeler içinde hatasız yap.<br>
-• 🪪 <strong>Özlük Bilgileri:</strong> Derece, kademe ve mesleki belgelerini güvenle arşivle.<br>
-• 🦺 <strong>Maaş Asistanı:</strong> Nöbet ücretleri, taban/teşvik ödemeleri ve maaş detaylarını takip et.<br><br>
-<span style="color: #e65100; font-weight: bold; display:block; text-align:center;">ve birçok özellik.. senin için! ✨</span>
-</p>
-    <button onclick="closeDialog()" style="margin-top:15px; padding:10px 25px; border-radius:12px; border:none; background:#0d47a1; color:white; font-weight: bold; cursor:pointer;">Kapat</button>
+  <!-- Çerez Onayı -->
+  <div class="cookie-banner" id="cookie-banner">
+    <p>Deneyiminizi iyileştirmek için çerezler ve analiz araçları kullanıyoruz. <a href="privacy/">Gizlilik Politikası</a></p>
+    <button type="button" id="cookie-accept">Kabul Et</button>
   </div>
-</div>
 
-<script>
-function openDialog() {
-  document.getElementById('featureModal').style.display = 'flex';
-}
-function closeDialog() {
-  document.getElementById('featureModal').style.display = 'none';
-}
-</script>
-
+  <script src="app.js"></script>
 </body>
 </html>
