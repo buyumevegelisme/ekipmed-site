@@ -4,8 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="referrer" content="strict-origin-when-cross-origin" />
-  <title>EkipMed | Nöbet Takibi, İlaç Hesaplama ve Ekip Uyumu</title>
-  <meta name="description" content="EkipMed sağlık çalışanlarına özel ücretsiz dijital asistandır. Nöbet listeni fotoğraftan aktar, ekibinle nöbet karşılaştır, ilaç doz ve infüzyon hesapla, maaş ve özlük takibini tek uygulamadan yönet." />
+  <title>EkipMed Mesai ve Nöbet Takibi</title>
+  <meta name="description" content="EkipMed; hemşire, ebe, doktor, paramedik, ATT, sağlık teknikeri ve tüm sağlık çalışanları için geliştirilen dijital nöbet takip ve mesai asistanıdır. Arkadaşlarını ekle, nöbetleri karşılaştır, ortak boş günlerini gör." />
   <link rel="canonical" href="https://ekipmed.net/" />
   <link rel="icon" type="image/png" href="https://i.hizliresim.com/7hkw84p.png" />
   <link rel="apple-touch-icon" href="https://i.hizliresim.com/7hkw84p.png" />
@@ -33,7 +33,6 @@
       <a href="/" class="brand-link">
         <img src="https://i.hizliresim.com/7hkw84p.png" alt="EkipMed Logo" class="brand-logo" />
         <span>EkipMed</span>
-        <span class="brand-badge">Ücretsiz</span>
       </a>
       <nav class="nav-links" aria-label="Ana Menü">
         <a href="#ekranlar" class="active">Ekranlar</a>
@@ -48,12 +47,12 @@
 
   <main>
     <div class="page-wrap">
-      <!-- Üst Göz Alıcı Uygulama İndirme Barı (Mobilde En Üstte) -->
+      <!-- Üst Uygulama İndirme Barı (Mobilde En Üstte) -->
       <div class="top-download-wrap">
         <div class="store-strip-compact">
           <div class="store-strip-text">
-            EkipMed Mobil Uygulamasını Ücretsiz İndir
-            <span>Nöbet Takvimi • İlaç Hesaplama • Ekip Uyumu • Maaş Asistanı</span>
+            EkipMed Mesai ve Nöbet Takibi
+            <span>Arkadaşlarını Ekle • Nöbetleri Karşılaştır • Ortak Boş Günleri Gör</span>
           </div>
           <div class="store-btns-compact">
             <a href="https://play.google.com/store/apps/details?id=com.buyumevegelisme.yavrum" target="_blank" rel="noopener noreferrer" class="store-btn-sm">▶ Android İndir</a>
@@ -65,12 +64,11 @@
       <!-- Hero & Doğrudan Görünür Ekran Görüntüleri -->
       <section class="hero-grid" aria-label="EkipMed Tanıtım">
         <div class="hero-content">
-          <div class="hero-pill">🩺 Sağlık Profesyonelleri İçin Geliştirildi • %100 Ücretsiz</div>
           <h1 class="hero-title">
-            <span class="gradient-text">Nöbet Takibi, Mesai Planlama ve Arkadaşlarla Karşılaştırma</span> Tek Uygulamada!
+            <span class="gradient-text">EkipMed Mesai ve Nöbet Takibi</span>
           </h1>
           <p class="hero-subtitle">
-            EkipMed; hemşire, ebe, doktor, paramedik, ATT, sağlık teknikeri ve tüm sağlık çalışanları için geliştirilen yeni nesil dijital nöbet takip ve mesai asistanıdır. Karmaşık nöbet çizelgelerini, kâğıt listeleri ve "Bu hafta sonu kiminle nöbetçiyim?" sorularını geride bırakın.
+            Hemşire, ebe, doktor, paramedik, ATT, sağlık teknikeri ve tüm sağlık çalışanları için yeni nesil dijital nöbet asistanı. Arkadaşlarını ekle, nöbet ve mesai takvimlerinizi tek ekranda yan yana karşılaştır, ortak boş günlerinizi saniyeler içinde gör.
           </p>
 
           <div class="hero-cta-group">
@@ -90,14 +88,8 @@
             </a>
           </div>
 
-          <div class="hero-trust-row">
-            <span class="trust-chip">📸 Listeden Otomatik Aktar</span>
-            <span class="trust-chip">👥 Ekip Karşılaştırma</span>
-            <span class="trust-chip">🧮 Doz &amp; İnfüzyon</span>
-          </div>
-
           <button type="button" id="open-feature-modal" class="feature-trigger-btn">
-            EkipMed sağlık profesyonelleri için neler yapabilir? ✨
+            EkipMed neler yapabilir? Tüm özellikleri gör ✨
           </button>
         </div>
 
@@ -108,61 +100,61 @@
             <button type="button" class="tab-pill">Ekip Karşılaştır</button>
             <button type="button" class="tab-pill">Anlık Mesai</button>
             <button type="button" class="tab-pill">Widget'lar</button>
-            <button type="button" class="tab-pill">Otomatik Aktar</button>
+            <button type="button" class="tab-pill">Kamerayla Tara</button>
             <button type="button" class="tab-pill">Tüm Araçlar</button>
-            <button type="button" class="tab-pill">Stajyer &amp; Sınav</button>
+            <button type="button" class="tab-pill">Stajyer &amp; İntern</button>
           </div>
 
           <div class="carousel-stage">
             <button type="button" class="carousel-arrow prev" id="carousel-prev" aria-label="Önceki ekran">‹</button>
             <div class="carousel-track" id="carousel-track">
               <div class="carousel-slide">
-                <img src="1.png" alt="EkipMed Nöbet Listesi ve Renkli Aylık Takvim" loading="eager" />
+                <img src="assets/1.jpg" onerror="this.onerror=null;this.src='1.png';" alt="EkipMed Nöbet Listesi ve Renkli Aylık Takvim" loading="eager" />
                 <div class="slide-caption">
                   <h3>Nöbet Listen Artık Cebinde</h3>
                   <p>Renkli aylık ve haftalık takvimde tüm nöbet, gündüz ve boş günlerin tek ekranda.</p>
                 </div>
               </div>
               <div class="carousel-slide">
-                <img src="2.png" alt="EkipMed Arkadaşlarla Nöbet Karşılaştırma" loading="lazy" />
+                <img src="assets/2.jpg" onerror="this.onerror=null;this.src='2.png';" alt="EkipMed Arkadaşlarla Nöbet Karşılaştırma" loading="lazy" />
                 <div class="slide-caption">
                   <h3>Arkadaşlarınla Nöbetini Karşılaştır</h3>
-                  <p>Tek kodla arkadaş ekle; ortak mesai ve birlikte boş olduğunuz günleri saniyeler içinde gör.</p>
+                  <p>Ortak mesai ve birlikte boş olduğunuz günleri tek ekranda saniyeler içinde gör.</p>
                 </div>
               </div>
               <div class="carousel-slide">
-                <img src="3.png" alt="EkipMed Bugün Kim Mesaide ve Kalan İzin Takibi" loading="lazy" />
+                <img src="assets/3.jpg" onerror="this.onerror=null;this.src='3.png';" alt="EkipMed Bugün Kim Mesaide ve Kalan İzin Takibi" loading="lazy" />
                 <div class="slide-caption">
                   <h3>Bugün Kim Mesaide Anında Gör</h3>
-                  <p>Kendi mesaini, kalan iznini, nöbet kontrollerini ve ekibinin durumunu tek bakışta takip et.</p>
+                  <p>Kendi mesaini, kalan iznini ve ekibinin çalışma durumunu tek bakışta takip et.</p>
                 </div>
               </div>
               <div class="carousel-slide">
-                <img src="4.png" alt="EkipMed Ana Ekran Widget Desteği" loading="lazy" />
+                <img src="assets/4.jpg" onerror="this.onerror=null;this.src='4.png';" alt="EkipMed Ana Ekran Widget Desteği" loading="lazy" />
                 <div class="slide-caption">
                   <h3>Ana Ekrandan Çalışma Planını Gör</h3>
-                  <p>Koyu ve açık tema uyumlu orta ve büyük boy widget'larla nöbetlerini kontrol et.</p>
+                  <p>Koyu ve açık tema uyumlu widget'larla sıradaki mesaini ana ekrandan kontrol et.</p>
                 </div>
               </div>
               <div class="carousel-slide">
-                <img src="5.png" alt="EkipMed Fotoğraftan Nöbet Listesi Aktarma" loading="lazy" />
+                <img src="assets/5.jpg" onerror="this.onerror=null;this.src='5.png';" alt="EkipMed Kamerayla Nöbet Listesi Tarama" loading="lazy" />
                 <div class="slide-caption">
                   <h3>Fotoğrafını Çek, Otomatik Aktar</h3>
-                  <p>Excel veya kağıt nöbet listeni kamerayla tara, saniyeler içinde dijital takvimine eklensin.</p>
+                  <p>Yapay zekâ destekli tarama ile kâğıt veya Excel nöbet listeni saniyeler içinde aktar.</p>
                 </div>
               </div>
               <div class="carousel-slide">
-                <img src="6.png" alt="EkipMed İlaç Hesaplama, Maaş, Becayiş ve Devir Notları" loading="lazy" />
+                <img src="assets/6.jpg" onerror="this.onerror=null;this.src='6.png';" alt="EkipMed Servis Yönetimi, İlaç Hesaplama ve Becayiş" loading="lazy" />
                 <div class="slide-caption">
-                  <h3>İşini Kolaylaştıran Tüm Araçlar Tek Yerde</h3>
-                  <p>İlaç hesaplama, ilaç rehberi, maaş hesabı, ücretsiz becayiş, forum, görevler ve devir notları.</p>
+                  <h3>Servis Yönetimi ve Tüm Araçlar</h3>
+                  <p>Devir notları, görevler, maaş hesabı, ücretsiz becayiş, forum ve ilaç hesaplama.</p>
                 </div>
               </div>
               <div class="carousel-slide">
-                <img src="7.png" alt="EkipMed Stajyer ve İntern Modu ile Sınav Sayaçları" loading="lazy" />
+                <img src="assets/7.jpg" onerror="this.onerror=null;this.src='7.png';" alt="EkipMed Stajyer ve İntern Modu ile Sınav Sayaçları" loading="lazy" />
                 <div class="slide-caption">
-                  <h3>Öğrenciden Uzmana Her Sağlıkçı İçin</h3>
-                  <p>Stajyer &amp; İntern modu, hasta/vaka takibi, rotasyon ve KPSS, TUS, DUS geri sayımları.</p>
+                  <h3>Stajyer ve İntern Modu</h3>
+                  <p>Klinik/vaka takibi, bakım planları, rotasyon, Focus Modu ve KPSS, TUS, DUS sayaçları.</p>
                 </div>
               </div>
             </div>
@@ -180,13 +172,13 @@
           </div>
 
           <div class="thumb-strip" aria-label="Küçük önizlemeler">
-            <button type="button" class="thumb-btn active"><img src="1.png" alt="Önizleme 1" /></button>
-            <button type="button" class="thumb-btn"><img src="2.png" alt="Önizleme 2" /></button>
-            <button type="button" class="thumb-btn"><img src="3.png" alt="Önizleme 3" /></button>
-            <button type="button" class="thumb-btn"><img src="4.png" alt="Önizleme 4" /></button>
-            <button type="button" class="thumb-btn"><img src="5.png" alt="Önizleme 5" /></button>
-            <button type="button" class="thumb-btn"><img src="6.png" alt="Önizleme 6" /></button>
-            <button type="button" class="thumb-btn"><img src="7.png" alt="Önizleme 7" /></button>
+            <button type="button" class="thumb-btn active"><img src="assets/1.jpg" onerror="this.onerror=null;this.src='1.png';" alt="Önizleme 1" /></button>
+            <button type="button" class="thumb-btn"><img src="assets/2.jpg" onerror="this.onerror=null;this.src='2.png';" alt="Önizleme 2" /></button>
+            <button type="button" class="thumb-btn"><img src="assets/3.jpg" onerror="this.onerror=null;this.src='3.png';" alt="Önizleme 3" /></button>
+            <button type="button" class="thumb-btn"><img src="assets/4.jpg" onerror="this.onerror=null;this.src='4.png';" alt="Önizleme 4" /></button>
+            <button type="button" class="thumb-btn"><img src="assets/5.jpg" onerror="this.onerror=null;this.src='5.png';" alt="Önizleme 5" /></button>
+            <button type="button" class="thumb-btn"><img src="assets/6.jpg" onerror="this.onerror=null;this.src='6.png';" alt="Önizleme 6" /></button>
+            <button type="button" class="thumb-btn"><img src="assets/7.jpg" onerror="this.onerror=null;this.src='7.png';" alt="Önizleme 7" /></button>
           </div>
         </div>
       </section>
@@ -204,16 +196,16 @@
             </iframe>
           </div>
           <div class="video-copy">
-            <div class="section-label">Uygulamayı Keşfet</div>
-            <h2>Kamerayla Tara, Ekibinle Karşılaştır, Hemen Başla</h2>
+            <div class="section-label">Arkadaşlarla Etkileşim &amp; Hızlı Kurulum</div>
+            <h2>"Bu Hafta Sonu Kiminle Nöbetçiyim?" Sorularını Geride Bırakın</h2>
             <p>
-              Aylık nöbet listesinin fotoğrafını çek; yapay zekâ destekli tarama ile tüm nöbetlerin saniyeler içinde dijital takvimine otomatik işlensin. Arkadaşlarını ekleyerek ortak boş günlerini tek ekranda yan yana gör.
+              EkipMed ile sadece kendi nöbetlerini değil, ekip arkadaşlarının ve sevdiklerinin mesai düzenini de kolayca takip et. Aylık nöbet listesinin fotoğrafını çek; yapay zekâ destekli tarama ile tüm nöbetlerin saniyeler içinde takvimine işlensin.
             </p>
             <ul class="video-highlights">
-              <li>📸 <strong>Yapay Zekâ Tarama:</strong> Kâğıt ve Excel listeleri saniyede aktar.</li>
-              <li>🤝 <strong>Ortak Boş Günler:</strong> Kahve ve tatil planlarını anında yap.</li>
-              <li>📅 <strong>8 / 16 / 24 Saat Vardiya:</strong> Gündüz, icap ve izinleri renk kodla.</li>
-              <li>📲 <strong>Ana Ekran Widget'ları:</strong> Sıradaki mesaini tek bakışta gör.</li>
+              <li>🤝 <strong>Ortak Boş Günler:</strong> Arkadaşlarınla takvimleri yan yana karşılaştır, kahve ve tatil planlarını saniyede yap.</li>
+              <li>👩‍⚕️ <strong>Kiminle Nöbetçisin?:</strong> Servisindeki ve diğer birimlerdeki arkadaşlarının çalışma günlerini anlık gör.</li>
+              <li>📸 <strong>Kamerayla Liste Tara:</strong> Kâğıt veya Excel listeni fotoğrafla, nöbetlerin otomatik eklensin.</li>
+              <li>📲 <strong>Takvim &amp; Widget:</strong> Nöbetlerini cihaz takvimine aktar, ana ekran widget'ıyla tek bakışta gör.</li>
             </ul>
             <a href="https://www.youtube.com/shorts/wzhZ3e1Kv_U" target="_blank" rel="noopener noreferrer" class="yt-watch-link">
               ▶ YouTube Shorts'ta İzle
@@ -222,21 +214,20 @@
         </div>
       </section>
 
-      <!-- Özellikler Bento Grid -->
+      <!-- Nizami ve Orantılı Özellik Grid'i -->
       <section class="features-section" id="ozellikler" aria-label="EkipMed Özellikleri">
         <div class="section-header">
-          <div class="section-label">Tamamen Ücretsiz Mobil Özellikler</div>
-          <h2 class="section-title">Sağlık Çalışanlarının Tüm İhtiyaçları Tek Ekranda</h2>
+          <div class="section-label">Tüm Sağlık Çalışanları İçin</div>
+          <h2 class="section-title">Ekip İletişimi ve Nöbet Yönetimi Tek Yerde</h2>
         </div>
 
         <div class="feature-grid">
           <article class="feature-card">
-            <div class="feature-strip" style="background: linear-gradient(90deg, #60A5FA, #4F46E5);"></div>
+            <div class="feature-strip" style="background: linear-gradient(90deg, #34D399, #059669);"></div>
             <div class="feature-body">
-              <div class="feature-icon" style="background: rgba(96, 165, 250, 0.16);">📅</div>
-              <span class="feature-badge" style="background: rgba(96, 165, 250, 0.18); color: #93C5FD;">AKILLI TAKVİM</span>
-              <h3>Dijital Nöbet ve Mesai</h3>
-              <p>8, 16 veya 24 saatlik vardiya, gündüz mesaisi, icap ve izin günlerini renk kodlarıyla takip et; cihaz takvimine senkronize et.</p>
+              <div class="feature-icon" style="background: rgba(52, 211, 153, 0.16);">👥</div>
+              <h3>Arkadaşlarla Karşılaştırma</h3>
+              <p>Arkadaşlarını ekle, nöbet ve mesai takvimlerinizi tek ekranda yan yana karşılaştır; ortak boş günleri ve kiminle nöbetçi olduğunu anında gör.</p>
             </div>
           </article>
 
@@ -244,19 +235,17 @@
             <div class="feature-strip" style="background: linear-gradient(90deg, #38BDF8, #0284C7);"></div>
             <div class="feature-body">
               <div class="feature-icon" style="background: rgba(56, 189, 248, 0.16);">📸</div>
-              <span class="feature-badge" style="background: rgba(56, 189, 248, 0.18); color: #7DD3FC;">YAPAY ZEKÂ TARAMA</span>
-              <h3>Kamerayla Liste Aktar</h3>
-              <p>Aylık nöbet listesinin fotoğrafını çek; yapay zekâ destekli tarama ile tüm nöbetlerin dijital takvimine otomatik işlensin.</p>
+              <h3>Kamerayla Nöbet Tara</h3>
+              <p>Aylık nöbet listesinin fotoğrafını çek; yapay zekâ destekli tarama ile tüm nöbetlerin saniyeler içinde dijital takvimine işlensin.</p>
             </div>
           </article>
 
           <article class="feature-card">
-            <div class="feature-strip" style="background: linear-gradient(90deg, #34D399, #059669);"></div>
+            <div class="feature-strip" style="background: linear-gradient(90deg, #60A5FA, #4F46E5);"></div>
             <div class="feature-body">
-              <div class="feature-icon" style="background: rgba(52, 211, 153, 0.16);">👥</div>
-              <span class="feature-badge" style="background: rgba(52, 211, 153, 0.18); color: #6EE7B7;">EKİP KARŞILAŞTIRMA</span>
-              <h3>Kiminle Nöbetçisin?</h3>
-              <p>Arkadaşlarını ekle; nöbet takvimlerinizi yan yana karşılaştır, ortak boş günleri ve birimindeki çalışma düzenini anında gör.</p>
+              <div class="feature-icon" style="background: rgba(96, 165, 250, 0.16);">📅</div>
+              <h3>Akıllı Nöbet Takvimi</h3>
+              <p>8, 16 veya 24 saatlik vardiya, gündüz mesaisi, icap ve izin günlerini renk kodlarıyla takip et; cihaz takvimine ve widget'lara aktar.</p>
             </div>
           </article>
 
@@ -264,19 +253,8 @@
             <div class="feature-strip" style="background: linear-gradient(90deg, #A78BFA, #7C3AED);"></div>
             <div class="feature-body">
               <div class="feature-icon" style="background: rgba(167, 139, 250, 0.16);">🏥</div>
-              <span class="feature-badge" style="background: rgba(167, 139, 250, 0.18); color: #DDD6FE;">SERVİS YÖNETİMİ</span>
               <h3>Servis &amp; Ekip Yönetimi</h3>
-              <p>Kendi servisini oluştur; devir notları, servis kuralları, malzeme takibi, servis bütçesi ve tekrarlı görevleri ekibinle yönet.</p>
-            </div>
-          </article>
-
-          <article class="feature-card">
-            <div class="feature-strip" style="background: linear-gradient(90deg, #FB7185, #E11D48);"></div>
-            <div class="feature-body">
-              <div class="feature-icon" style="background: rgba(251, 113, 133, 0.16);">🧮</div>
-              <span class="feature-badge" style="background: rgba(251, 113, 133, 0.18); color: #FECDD3;">KLİNİK ASİSTAN</span>
-              <h3>İlaç Hesaplama &amp; Rehber</h3>
-              <p>Doz, infüzyon ve cc/saat hesaplamalarına ve güncel ilaç notlarına nöbet sırasında hızla ulaş; görev hatırlatıcılarını kaçırma.</p>
+              <p>Kendi servisini oluştur; devir notları, servis kuralları, malzeme takibi, servis bütçesi ve tekrarlı görevleri ekibinle ortak yönet.</p>
             </div>
           </article>
 
@@ -284,19 +262,8 @@
             <div class="feature-strip" style="background: linear-gradient(90deg, #FBBF24, #D97706);"></div>
             <div class="feature-body">
               <div class="feature-icon" style="background: rgba(251, 191, 36, 0.16);">🦺</div>
-              <span class="feature-badge" style="background: rgba(251, 191, 36, 0.18); color: #FDE68A;">MAAŞ &amp; ÖZLÜK</span>
-              <h3>Maaş, Ek Ödeme &amp; İzin</h3>
-              <p>Fazla mesai, gece ve bayram nöbeti, derece/kademe ve ek ödemeleri hesapla; yıllık izin, şua izni ve raporlarını düzenli tut.</p>
-            </div>
-          </article>
-
-          <article class="feature-card">
-            <div class="feature-strip" style="background: linear-gradient(90deg, #F97316, #EA580C);"></div>
-            <div class="feature-body">
-              <div class="feature-icon" style="background: rgba(249, 115, 22, 0.16);">🎓</div>
-              <span class="feature-badge" style="background: rgba(249, 115, 22, 0.18); color: #FED7AA;">STAJYER &amp; İNTERN</span>
-              <h3>Stajyer ve İntern Modu</h3>
-              <p>Klinik, hasta, vaka, konsültasyon, bakım planı ve rotasyon takibi; dönem ekibi, KPSS/TUS/DUS sayaçları ve Focus Modu.</p>
+              <h3>Maaş, Ek Ödeme &amp; Özlük</h3>
+              <p>Fazla mesai, gece ve bayram nöbeti, derece/kademe ve güncel ek ödemeleri hesapla; yıllık izin, şua izni ve raporlarını düzenli tut.</p>
             </div>
           </article>
 
@@ -304,16 +271,33 @@
             <div class="feature-strip" style="background: linear-gradient(90deg, #818CF8, #4F46E5);"></div>
             <div class="feature-body">
               <div class="feature-icon" style="background: rgba(129, 140, 248, 0.16);">🔄</div>
-              <span class="feature-badge" style="background: rgba(129, 140, 248, 0.18); color: #C7D2FE;">TOPLULUK</span>
-              <h3>Ücretsiz Becayiş &amp; Forum</h3>
-              <p>Türkiye genelindeki sağlık çalışanlarıyla iletişim kur, ücretsiz becayiş ilanlarına göz at ve deneyimlerini paylaş.</p>
+              <h3>Becayiş &amp; Forum</h3>
+              <p>Türkiye genelindeki sağlık çalışanlarıyla iletişim kur, ücretsiz becayiş ilanlarına göz at ve mesleki paylaşımlara katıl.</p>
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-strip" style="background: linear-gradient(90deg, #F97316, #EA580C);"></div>
+            <div class="feature-body">
+              <div class="feature-icon" style="background: rgba(249, 115, 22, 0.16);">🎓</div>
+              <h3>Stajyer &amp; İntern Modu</h3>
+              <p>Klinik, hasta/vaka ve konsültasyon takibi, bakım planları, rotasyon, dönem ekibi, Focus Modu ve KPSS, TUS, DUS sayaçları.</p>
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-strip" style="background: linear-gradient(90deg, #FB7185, #E11D48);"></div>
+            <div class="feature-body">
+              <div class="feature-icon" style="background: rgba(251, 113, 133, 0.16);">🧮</div>
+              <h3>İlaç Hesaplama &amp; Rehber</h3>
+              <p>Doz, infüzyon ve cc/saat hesaplamalarına ve güncel ilaç notlarına nöbet sırasında hızla ulaş.</p>
             </div>
           </article>
         </div>
       </section>
 
       <!-- Kimler İçin Tasarlandı & S.S.S. -->
-      <section class="editorial-section" id="sss" aria-label="Kimler İçin Tasarlandı ve Sıkça Sorulan Sorular">
+      <section class="editorial-section" id="sss" aria-label="Kimler İçin Tasarlandı">
         <div class="editorial-card">
           <h2>Kimler İçin Tasarlandı?</h2>
           <p>
@@ -321,8 +305,8 @@
           </p>
           <div class="faq-grid">
             <div class="faq-item">
-              <h3>Stajyer ve İntern Modu neleri kapsıyor?</h3>
-              <p>Hemşirelik, ebelik, tıp fakültesi ve SHMYO öğrencileri için hasta/vaka ve konsültasyon takibi, bakım planları, rotasyon, ders notları, dönem ekibi, KPSS/TUS/DUS sayaçları ve Focus Modu sunar.</p>
+              <h3>Arkadaşlarımla nöbetimi nasıl karşılaştırırım?</h3>
+              <p>Uygulamadan arkadaşını ekleyerek nöbet ve mesai takvimlerinizi tek ekranda yan yana görebilir, ortak boş günlerinizi ve birlikte çalıştığınız nöbetleri anında takip edebilirsin.</p>
             </div>
             <div class="faq-item">
               <h3>Nöbet listemi tek tek girmem gerekir mi?</h3>
@@ -334,7 +318,7 @@
             </div>
             <div class="faq-item">
               <h3>Klinik kararlarda nasıl kullanılmalıdır?</h3>
-              <p>Uygulamadaki ilaç ve doz hesaplayıcılar yardımcı asistanlık amaçlıdır. Klinik kararlarda daima resmi protokolleri ve 8 Doğru İlaç İlkesini esas alınız.</p>
+              <p>Uygulamadaki araçlar sağlık çalışanlarına asistanlık etmek amacıyla geliştirilmiştir. Klinik kararlarda daima resmi protokolleri ve 8 Doğru İlaç İlkesini esas alınız.</p>
             </div>
           </div>
         </div>
@@ -342,8 +326,8 @@
 
       <!-- Alt Dönüşüm (İndirme) Kartı -->
       <section class="bottom-cta-card" aria-label="Uygulamayı İndir">
-        <h2>Nöbetlerini ve Ekibini Bugün Organize Et</h2>
-        <p>Saniyeler içinde indir, ücretsiz hesabını oluştur ve tüm sağlık asistanı araçlarını hemen kullanmaya başla.</p>
+        <h2>Ekibinle Uyum İçinde Çalışmaya Hemen Başla</h2>
+        <p>EkipMed'i indir, nöbet listeni saniyeler içinde aktar ve arkadaşlarınla ortak boş günlerini hemen keşfet.</p>
         <div class="hero-cta-group">
           <a href="https://play.google.com/store/apps/details?id=com.buyumevegelisme.yavrum" target="_blank" rel="noopener noreferrer" class="store-btn-lg">
             <div class="store-btn-icon">▶</div>
@@ -383,13 +367,13 @@
     <div class="modal-box">
       <h3>EkipMed Özellikleri</h3>
       <ul class="modal-list">
-        <li>👥 <strong>Birim Oluşturma:</strong> Servisini/birimini kur, iş arkadaşlarınla mükemmel uyumu yakala.</li>
-        <li>📅 <strong>Mesai ve Nöbet Takibi:</strong> Aylık çalışma takvimini hatasız planla, listele ve fotoğraftan otomatik aktar.</li>
-        <li>📊 <strong>Ana Ekran Planı:</strong> Günlük çalışma ve dinlenme döngünü widget'larla tek bakışta gör.</li>
-        <li>🧮 <strong>Gelişmiş İlaç Hesaplama:</strong> Doz, cc/saat ve infüzyon hesaplamalarını saniyeler içinde hatasız yap.</li>
-        <li>🪪 <strong>Özlük Bilgileri:</strong> Derece, kademe ve mesleki belgelerini güvenle arşivle.</li>
-        <li>🦺 <strong>Maaş Asistanı:</strong> Nöbet ücretleri, taban/teşvik ödemeleri ve maaş detaylarını takip et.</li>
-        <li>🎓 <strong>Stajyer &amp; İntern Modu:</strong> Hasta/vaka takibi, rotasyon ve KPSS, TUS, DUS sayaçları.</li>
+        <li>👥 <strong>Arkadaşlarla Karşılaştırma:</strong> Nöbet ve mesai takvimlerini yan yana gör, ortak boş günlerini anında planla.</li>
+        <li>📸 <strong>Kamerayla Nöbet Tarama:</strong> Aylık nöbet listesinin fotoğrafını çek, saniyeler içinde dijital takvimine aktar.</li>
+        <li>📅 <strong>Akıllı Nöbet Takvimi:</strong> 8/16/24 saatlik vardiya, gündüz, icap ve izinleri takip et; cihaz takvimi ve widget ile kullan.</li>
+        <li>🏥 <strong>Servis Yönetimi:</strong> Servisini kur; devir notları, kurallar, malzeme ve bütçe takibini ekibinle yönet.</li>
+        <li>🦺 <strong>Maaş &amp; Özlük Takibi:</strong> Fazla mesai, gece/bayram nöbeti, şua izni, yıllık izin ve raporlarını düzenli tut.</li>
+        <li>🎓 <strong>Stajyer &amp; İntern Modu:</strong> Hasta/vaka takibi, bakım planları, rotasyon, Focus Modu ve KPSS/TUS/DUS sayaçları.</li>
+        <li>🧮 <strong>İlaç Hesaplama &amp; Becayiş:</strong> Doz, infüzyon ve cc/saat hesaplamaları, ücretsiz becayiş ilanları ve forum.</li>
       </ul>
       <button type="button" class="btn-primary" id="close-feature-modal">Kapat</button>
     </div>
